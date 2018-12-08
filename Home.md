@@ -12,6 +12,6 @@
 
 ## Project Details
 * Gather Training Data/Test Data
-* Conventions for class variable
+* [Conventions](conventions_for_class.md) for class variable
 * Model training, validation, and testing
 * Develop data product
