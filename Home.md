@@ -1,7 +1,5 @@
 # Welcome to the sdtm_mapper wiki!
 
-TEST TEST
-
 ## Project Considerations
 * Open Source
 * Remote Repository: See [Git Intro](https://stomioka.github.io/sdtm_mapper/doc/git-intro-phuse.slides.html#/).
@@ -25,7 +23,7 @@ TEST TEST
   - [ ] AWS SageMaker (TF, mxnet, PyTorch, Gluon, keras etc available,  R can be added scikit-learn recently added)
   - [ ] IBM Watson ML (Just GUI???)
 * Final outputs:
-  - [ ] Specs
+  - [x] Specs
   - [ ] SAS code
   - [ ] Datasets
   - [ ] ???
@@ -34,7 +32,8 @@ TEST TEST
   - [ ] R library
   - [ ] Python package
   - [ ] command line
-  - [x] production ready model
+  - [ ] production ready model
+  - [x] whitepaper - discuss the methology for data pre-processing and algorithms, and the performance
 * Name of the project: <input type="text" id="name" name="name"/>
 * Present the project at PhUSE 2019? <input type="text" id="name" name="name"/>
 
