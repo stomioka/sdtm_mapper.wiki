@@ -1,5 +1,7 @@
 # Welcome to the sdtm_mapper wiki!
 
+TEST TEST
+
 ## Project Considerations
 * Open Source
 * Remote Repository: See [Git Intro](https://stomioka.github.io/sdtm_mapper/doc/git-intro-phuse.slides.html#/).
@@ -44,4 +46,4 @@
 ---
 
 ## Potential Activities
-[Ideas](https://github.com/stomioka/sdtm_mapper/wiki/other-ideas)
+[Ideas](other-ideas)
