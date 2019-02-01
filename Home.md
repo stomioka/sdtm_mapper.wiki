@@ -2,7 +2,7 @@
 
 ## Project Considerations
 * Open Source
-* Code Repository: Github
+* Code Repository: Github. See [Git Intro](https://stomioka.github.io/sdtm_mapper/doc/git-intro-phuse.slides.html#/)
 * Data Storage: TBD – depends on company’s policy
 * Programming Language and Versions - R or Python 3?
 * What is the end outputs? Specs? SAS code? Datasets?
