@@ -38,10 +38,10 @@
 
 ## Project Details
 * Gather Training Data/Test Data
-* [Conventions](conventions_for_class.md) for class variable
+* [Conventions](conventions_for_class) for class variable
 * Model training, validation, and testing
 * Develop data product
 ---
 
 ## Potential Activities
-[Ideas](docs/other-ideas.md)
+[Ideas](https://github.com/stomioka/sdtm_mapper/wiki/other-ideas)
